@@ -2,6 +2,7 @@ package Generics_in_Class;
 
 class Box<T>
 {
+    // Practicing Git version control
     T value;
 
     // Constructor
